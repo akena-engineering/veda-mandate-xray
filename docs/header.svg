@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none" font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Mandate X-ray: who can move a Veda vault's money, and where</title>
+  <defs>
+    <linearGradient id="wash" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0.35" stop-color="#fbfbfc" />
+      <stop offset="1" stop-color="#e4e4ff" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#wash)" />
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="23.5" stroke="#1b1d28" stroke-opacity="0.08" />
+
+  <!-- The app's mark: ink tile, lavender edge, white diagonal -->
+  <g transform="translate(72 84)">
+    <rect width="64" height="64" rx="18" fill="#1b1d28" />
+    <rect x="2.5" y="2.5" width="59" height="59" rx="15.5" stroke="#797cff" stroke-width="5" />
+    <path d="M20 44 44 20" stroke="#fff" stroke-width="5" stroke-linecap="round" />
+  </g>
+  <text x="156" y="136" font-size="60" font-weight="600" letter-spacing="-2" fill="#0f1016">Mandate X-ray</text>
+  <text x="72" y="206" font-size="28" fill="#5c6273">Every permission a Veda vault's strategist has,</text>
+  <text x="72" y="244" font-size="28" fill="#5c6273">next to what it actually did.</text>
+
+  <!-- Treemap of counterparties, tinted by the dominant kind of permission -->
+  <g transform="translate(740 64)">
+    <rect width="468" height="192" rx="12" fill="#fff" stroke="#1b1d28" stroke-opacity="0.08" />
+    <rect x="12" y="12" width="176" height="168" rx="8" fill="#ecedff" />
+    <rect x="196" y="12" width="124" height="104" rx="8" fill="#ecedff" />
+    <rect x="328" y="12" width="128" height="104" rx="8" fill="#fde9e4" />
+    <rect x="196" y="124" width="84" height="56" rx="8" fill="#e6f3ec" />
+    <rect x="288" y="124" width="80" height="56" rx="8" fill="#fbf0dc" />
+    <rect x="376" y="124" width="80" height="56" rx="8" fill="#e9eaee" />
+    <g font-size="17" font-weight="600" fill="#1b1d28">
+      <text x="26" y="40">Odos</text>
+      <text x="210" y="40">1inch</text>
+      <text x="342" y="40">LayerZero</text>
+      <text x="210" y="152">Aave</text>
+      <text x="302" y="152">Pendle</text>
+    </g>
+    <g font-size="14" fill="#5c6273">
+      <text x="26" y="62">1,180</text>
+      <text x="210" y="62">605</text>
+      <text x="342" y="62">Bridge out</text>
+    </g>
+  </g>
+</svg>
